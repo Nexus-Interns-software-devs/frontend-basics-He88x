@@ -104,7 +104,7 @@ Create a semantic HTML homepage for your portfolio website that will serve as th
 
     <!-- TODO: Add hero section -->
     <main>
-      <section id="welcome">
+      <section id="hero">
         <h2>Welcome</h2>
         <img src="" alt="My Photo" />
         <p>
