@@ -61,12 +61,14 @@ Create a semantic HTML homepage for your portfolio website that will serve as th
 **Note:** This ticket focuses on HTML structure only. Styling will come in later tickets.
 
 ### Content Tips:
+
 - **Be authentic** - Write in your own voice
 - **Be concise** - Homepage is a preview, not your life story
 - **Be professional** - You're building a portfolio to get hired
 - **Be specific** - "Full-stack developer passionate about accessibility" beats "I like coding"
 
 ### Structure Tips:
+
 - Use semantic elements that describe your content
 - Organize with clear sections
 - Think about the user journey (what should they see first?)
@@ -79,27 +81,83 @@ Create a semantic HTML homepage for your portfolio website that will serve as th
 ```html
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="[Your name] - [Your role] portfolio">
-  <title>[Your Name] - Web Developer Portfolio</title>
-</head>
-<body>
-  
-  <!-- TODO: Add header with navigation -->
-  
-  <!-- TODO: Add hero section -->
-  
-  <!-- TODO: Add about preview section -->
-  
-  <!-- TODO: Add featured projects section -->
-  
-  <!-- TODO: Add call-to-action section -->
-  
-  <!-- TODO: Add footer -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="[Your name] - [Your role] portfolio" />
+    <title>Abdulhameed Mohammed - Web Developer Portfolio</title>
+  </head>
+  <body>
+    <!-- TODO: Add header with navigation -->
+    <header>
+      <h1></h1>
+      <nav>
+        <ul>
+          <!-- TODO: Add navigation links to your sections -->
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#goals">Goals</a></li>
+        </ul>
+      </nav>
+    </header>
 
-</body>
+    <!-- TODO: Add hero section -->
+    <main>
+      <section id="hero">
+        <h2>Welcome</h2>
+        <img src="" alt="My Photo" />
+        <p>
+          Hi! I'm Abdulhameed Mohammed Osimen, i am a computer science student,
+          learning software engineering
+        </p>
+      </section>
+
+      <!-- TODO: Add about preview section -->
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          Hi! I'm Abdulhameed Mohammed Osimen, i am a computer science student,
+          learning software engineering with JavaScript, HTML5 and CSS for the
+          front-end and node.js as the runtime for my JavaScript code,The reason
+          i started learning how to code is because i want to get the knowledge
+          and develop a skill for problem solving and in the future i also want
+          to have my own company where i build software applications to help
+          solve peoples problems. What excites me about coding is the way it
+          challenges you to think deeply before solving a problem and it
+          encourages me to sit down everyday just to solve a particular problem.
+        </p>
+      </section>
+
+      <!-- TODO: Add featured projects section -->
+      <section id="projects">
+        <h2>Featured Projects</h2>
+      </section>
+
+      <!-- TODO: Add call-to-action section -->
+
+      <button>Contact Me</button>
+
+      <!-- TODO: Add footer -->
+      <footer>
+        <p>&copy; 2026 Abdulhameed Mohammed Osimen. All rights reserved.</p>
+
+        <!-- TODO: Add your social media or contact links -->
+        <nav aria-label="Social Media">
+          <a href="https://github.com/He88x" target="_blank">GitHub</a>
+          <a
+            href="https://linkedin.com/in/abdulhameed-mohammed-osimen"
+            target="_blank"
+            >LinkedIn</a
+          >
+          <a href="mailto:hameedz069@gmail.com">Email</a>
+          <!-- Add more links as needed -->
+        </nav>
+      </footer>
+    </main>
+
+    <!-- TODO: Add about preview section -->
+  </body>
 </html>
 ```
 
@@ -154,6 +212,7 @@ Your submission is complete when:
    - Screenshot showing "Document checking completed. No errors found."
 
 **Submission Message Format:**
+
 ```
 TICKET-09 Submission
 Name: [Your Name]
@@ -169,6 +228,7 @@ Validator: Passed ✅
 ### Stuck on content?
 
 **Hero Section Example:**
+
 ```html
 <section class="hero">
   <h1>Hi, I'm [Your Name]</h1>
@@ -178,22 +238,27 @@ Validator: Passed ✅
 ```
 
 **About Preview Example:**
+
 ```html
 <section id="about-preview">
   <h2>About Me</h2>
-  <p>I'm a passionate developer currently in a software development bootcamp, 
-     learning to build modern web applications. I love solving problems through 
-     code and creating user-friendly digital experiences.</p>
+  <p>
+    I'm a passionate developer currently in a software development bootcamp,
+    learning to build modern web applications. I love solving problems through
+    code and creating user-friendly digital experiences.
+  </p>
   <a href="about.html">Learn More About Me →</a>
 </section>
 ```
 
 ### SEO Tips:
+
 - Write a compelling meta description (150-160 characters)
 - Use descriptive title (shows in search results)
 - Use semantic HTML (helps search engines understand your content)
 
 ### Common Mistakes:
+
 - ❌ Using too many `<div>` elements instead of semantic tags
 - ❌ Skipping heading levels (h1 → h3, missing h2)
 - ❌ Forgetting viewport meta tag
@@ -214,16 +279,19 @@ Validator: Passed ✅
 ## 🏆 BONUS CHALLENGES (+1 point each)
 
 **Bonus 1: Advanced SEO**
+
 - Add Open Graph meta tags for social media sharing
 - Add favicon
 - Include structured data (JSON-LD)
 
 **Bonus 2: Multiple Pages**
+
 - Create skeleton for About, Projects, and Contact pages
 - All linked from navigation
 - Consistent header/footer across pages
 
 **Bonus 3: Accessibility Audit**
+
 - Run Lighthouse accessibility audit (80+ score)
 - Include screenshot in submission
 

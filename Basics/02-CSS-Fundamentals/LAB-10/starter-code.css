@@ -32,6 +32,9 @@ body {
 
 /* TODO: Add max-width container for main content */
 main {
+  max-width: 800px; 
+  margin:0 auto ;
+  padding: 0 1rem;
   /* HINT: max-width: 800px; margin: 0 auto; padding: 0 1rem; */
 }
 
@@ -40,9 +43,13 @@ main {
    ======================================== */
 header {
   /* TODO: Add background color */
+  background-color: var(--background-color);
   /* TODO: Add padding (2rem recommended) */
+  padding: 2rem;
   /* TODO: Center text */
+  text-align: center;
   /* TODO: Add text color (white for dark backgrounds) */
+  color: var(--text-color);
 }
 
 header h1 {
